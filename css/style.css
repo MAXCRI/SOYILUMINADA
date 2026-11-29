@@ -341,7 +341,7 @@ nav {
     padding: 0;
     margin: 60px auto 0;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, 1fr);
     max-width: 1050px
 }
 
@@ -379,35 +379,26 @@ nav {
     margin: 25px 0 32px
 }
 
+/* Pie de página */
+
 footer {
-    background: var(--ink);
-    color: #e9e7df;
-    padding: 60px clamp(22px, 8vw, 130px);
-    display: grid;
-    grid-template-columns: 1fr 1fr auto;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 25px
+    text-align: center;
+    gap: 15px;
+    padding: 35px 20px;
 }
 
 footer p {
-    font-size: .78rem;
-    color: #aeb8b2
+    margin: 0;
 }
 
-footer>div {
-    display: flex;
-    gap: 24px;
-    text-transform: uppercase;
-    font-size: .67rem;
-    letter-spacing: .1em
-}
-
-footer>small {
-    grid-column: 1/-1;
-    border-top: 1px solid #ffffff1f;
-    padding-top: 25px;
-    color: #91a099;
-    font-size: .62rem
+footer small {
+    width: 100%;
+    border-top: 1px solid #52635a;
+    padding-top: 20px;
+    margin-top: 10px;
 }
 
 .detail-head {
@@ -618,4 +609,66 @@ footer>small {
 .detail-hero .kicker,
 .detail-hero .service-location {
     color: #fff;
+}
+.contact-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+/* Footer centrado */
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    padding: 40px 8%;
+}
+
+footer .brand,
+footer p,
+footer small {
+    text-align: center;
+    margin: 0;
+    align-self: center;
+    width: 100%;
+}
+
+footer small {
+    border-top: 1px solid #415049;
+    padding-top: 20px;
+    margin-top: 10px;
+}
+
+/* Footer centrado */
+
+footer {
+    background: #24332d;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 15px;
+    padding: 40px 8%;
+}
+
+footer .brand,
+footer p,
+footer small {
+    text-align: center;
+    margin: 0;
+    align-self: center;
+    width: 100%;
+}
+
+footer small {
+    border-top: 1px solid #415049;
+    padding-top: 20px;
+    margin-top: 10px;
 }
